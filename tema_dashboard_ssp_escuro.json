@@ -1,0 +1,267 @@
+{
+  "name": "SSP Escuro Ciano",
+  "dataColors": [
+    "#22D3EE",
+    "#A78BFA",
+    "#FBBF24",
+    "#34D399",
+    "#60A5FA",
+    "#F472B6",
+    "#FB923C",
+    "#2DD4BF"
+  ],
+  "background": "#161C2E",
+  "foreground": "#EEF2FA",
+  "tableAccent": "#22D3EE",
+  "good": "#34D399",
+  "neutral": "#FBBF24",
+  "bad": "#F87171",
+  "maximum": "#22D3EE",
+  "center": "#0E7490",
+  "minimum": "#1B2740",
+  "null": "#5B6B88",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#EEF2FA"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#EEF2FA"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#B0BED6"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#94A3BE"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          { "show": false }
+        ],
+        "title": [
+          { "show": false }
+        ],
+        "border": [
+          { "show": false }
+        ],
+        "visualHeader": [
+          { "show": false }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#0B0F19" } }, "transparency": 0 }
+        ],
+        "outspace": [
+          { "color": { "solid": { "color": "#0B0F19" } } }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#EEF2FA" } },
+            "fontSize": 26,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryLabels": [
+          { "show": false }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          { "show": false }
+        ],
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#EEF2FA" } },
+            "background": { "solid": { "color": "#161C2E" } },
+            "outline": "None",
+            "textSize": 11
+          }
+        ],
+        "slicerHeader": [
+          { "show": false }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "labelColor": { "solid": { "color": "#94A3BE" } },
+            "lineColor": { "solid": { "color": "#2C3650" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": { "solid": { "color": "#94A3BE" } },
+            "gridlineColor": { "solid": { "color": "#2C3650" } },
+            "showAxisTitle": false
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": { "solid": { "color": "#B0BED6" } },
+            "position": "Top"
+          }
+        ],
+        "lineStyles": [
+          { "strokeWidth": 3, "showMarker": true, "markerSize": 5 }
+        ]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "labelColor": { "solid": { "color": "#94A3BE" } },
+            "lineColor": { "solid": { "color": "#2C3650" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": { "solid": { "color": "#94A3BE" } },
+            "gridlineColor": { "solid": { "color": "#2C3650" } },
+            "showAxisTitle": false
+          }
+        ],
+        "labels": [
+          {
+            "color": { "solid": { "color": "#EEF2FA" } }
+          }
+        ]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "labelColor": { "solid": { "color": "#B0BED6" } },
+            "lineColor": { "solid": { "color": "#2C3650" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": { "solid": { "color": "#94A3BE" } },
+            "gridlineColor": { "solid": { "color": "#2C3650" } },
+            "showAxisTitle": false
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#EEF2FA" } }
+          }
+        ]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "legend": [
+          {
+            "labelColor": { "solid": { "color": "#B0BED6" } },
+            "position": "Bottom"
+          }
+        ],
+        "labels": [
+          {
+            "color": { "solid": { "color": "#EEF2FA" } }
+          }
+        ]
+      }
+    },
+    "treemap": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#0B0F19" } }
+          }
+        ],
+        "legend": [
+          { "show": false }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#EEF2FA" } },
+            "backColor": { "solid": { "color": "#1E2A44" } }
+          }
+        ],
+        "rowHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#B0BED6" } },
+            "backColor": { "solid": { "color": "#161C2E" } }
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#EEF2FA" } },
+            "backColorPrimary": { "solid": { "color": "#161C2E" } },
+            "fontColorSecondary": { "solid": { "color": "#EEF2FA" } },
+            "backColorSecondary": { "solid": { "color": "#161C2E" } }
+          }
+        ],
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontalColor": { "solid": { "color": "#2C3650" } }
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontColor": { "solid": { "color": "#EEF2FA" } },
+            "backColor": { "solid": { "color": "#1E2A44" } }
+          }
+        ],
+        "values": [
+          {
+            "fontColorPrimary": { "solid": { "color": "#EEF2FA" } },
+            "backColorPrimary": { "solid": { "color": "#161C2E" } },
+            "fontColorSecondary": { "solid": { "color": "#EEF2FA" } },
+            "backColorSecondary": { "solid": { "color": "#1B2336" } }
+          }
+        ],
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontalColor": { "solid": { "color": "#2C3650" } }
+          }
+        ]
+      }
+    },
+    "map": {
+      "*": {
+        "bubbles": [
+          { "bubbleSize": -5 }
+        ],
+        "legend": [
+          { "show": false }
+        ]
+      }
+    }
+  }
+}
